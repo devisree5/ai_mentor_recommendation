@@ -1,0 +1,34 @@
+# Dependency Directories
+frontend/node_modules/
+backend/.venv/
+
+# Build caches & outputs
+frontend/.next/
+frontend/out/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/api/__pycache__/
+backend/app/core/__pycache__/
+backend/app/models/__pycache__/
+backend/app/schemas/__pycache__/
+backend/app/services/__pycache__/
+
+# Local SQLite databases
+backend/*.db
+backend/*.sqlite3
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Credentials & secrets
+.env
+*.env
+backend/.env
+backend/.env.example
+
